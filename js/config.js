@@ -8,7 +8,7 @@ window.TAG_AWAY_CONFIG = {
   brandName: "Tag-Away",
   phoneDisplay: "(213) 555-0194",
   phoneHref: "tel:+12135550194",
-  email: "albert@tag-away.com",
+  email: "tagawayguys@tag-away.com",
   serviceRegion: "Downtown LA (DTLA), Arts District & Greater Los Angeles",
   hours: "Mon–Sat, 6:00 AM – 8:00 PM (After-Hours Installs Available)",
   emergencyLineNote: "24/7 Emergency DTLA Graffiti & Shattered-Glass Dispatch",

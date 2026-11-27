@@ -360,7 +360,7 @@
       const summaryText = lines.join("\n");
       summaryEl.textContent = summaryText;
 
-      const email = (window.TAG_AWAY_CONFIG && window.TAG_AWAY_CONFIG.email) || "albert@tag-away.com";
+      const email = (window.TAG_AWAY_CONFIG && window.TAG_AWAY_CONFIG.email) || "tagawayguys@tag-away.com";
       const subject = encodeURIComponent(
         "Commercial Film / Graffiti Request — " + (business || name)
       );
