@@ -2,128 +2,827 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Tag-Away!!!</title>
-  <style>
-    body {
-      background: #c80000; /* Red */
-      color: #ffe600;      /* Yellow font */
-      font-family: Arial, Helvetica, sans-serif;
-      margin: 0;
-      padding: 0;
-    }
-    header {
-      background: #ffe600; /* Yellow */
-      color: #c80000;      /* Red text in header for contrast */
-      padding: 40px 0 20px 0;
-      text-align: center;
-      font-size: 4.5em;
-      font-weight: bold;
-      letter-spacing: 3px;
-      border-bottom: 4px solid #c80000;
-    }
-    main {
-      padding: 32px 12vw;
-      font-size: 1.1em;
-      line-height: 1.7;
-    }
-    h2, h3, h4 {
-      color: #ffe600;
-      margin-top: 32px;
-      margin-bottom: 12px;
-      letter-spacing: 1px;
-    }
-    .section {
-      margin-bottom: 30px;
-    }
-    .cta {
-      background: #ffe600;
-      color: #c80000;
-      padding: 20px;
-      border-radius: 12px;
-      text-align: center;
-      font-size: 1.3em;
-      font-weight: bold;
-      margin-top: 32px;
-      margin-bottom: 32px;
-    }
-    .gallery {
-      display: flex;
-      gap: 16px;
-      flex-wrap: wrap;
-      margin-top: 16px;
-    }
-    .gallery img {
-      border: 3px solid #ffe600;
-      border-radius: 8px;
-      width: 220px;
-      height: 140px;
-      object-fit: cover;
-    }
-    a {
-      color: #ffe600;
-      text-decoration: underline;
-    }
-    @media (max-width: 700px) {
-      main { padding: 20px 5vw; }
-      header { font-size: 1.7em; padding: 22px 0 12px 0;}
-      .gallery img { width: 100px; height: 70px; }
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tag-Away | DTLA Commercial Tint, Security Film &amp; Graffiti Removal</title>
+  <meta name="description" content="Owner-operated commercial window tinting, heavy-duty 8-mil to 14-mil security film installation, and 24/7 storefront graffiti removal with sacrificial anti-graffiti film serving Downtown Los Angeles (DTLA) and Greater LA commercial businesses.">
+  <meta property="og:title" content="Tag-Away by Albert Camacho | DTLA Commercial Window Tint, Security Film &amp; Graffiti Removal">
+  <meta property="og:description" content="Direct, owner-operated commercial window tinting, security film installation, and rapid graffiti removal near Downtown Los Angeles.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/dtla-hero-storefront.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23B81D13'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='19' font-weight='700' fill='%23FFD83D'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Tag-Away Commercial Window Film & Graffiti Removal",
+    "founder": {
+      "@type": "Person",
+      "name": "Albert Camacho"
+    },
+    "description": "Owner-operated commercial window tinting, safety and security film installation, sacrificial anti-graffiti film, and emergency graffiti removal for commercial properties in Downtown Los Angeles (DTLA) and Greater LA.",
+    "areaServed": "Downtown Los Angeles, Arts District, Historic Core, Fashion District, Greater Los Angeles",
+    "serviceType": [
+      "Commercial Window Tinting",
+      "Security Window Film Installation",
+      "Anti-Graffiti Film Installation",
+      "Commercial Graffiti Removal",
+      "Window Tint Removal"
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header>
-    Tag-Away!!!
-  </header>
-  <main>
-    <div class="section">
-      <h2>Fast, Reliable & Professional Service</h2>
-      <p>
-        Got unsightly graffiti or stubborn tint film? We specialize in complete removal and cleaning for commercial, residential, and automotive clients. Our expert technicians use cutting-edge tools and eco-friendly solutions to restore your glass to a spotless shine, protecting your property’s image and value.
-      </p>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Red & Yellow Brand Dispatch Ribbon -->
+  <div class="top-ribbon">
+    <div class="container top-ribbon__inner">
+      <span>DTLA &amp; Greater LA Commercial Glass &middot; Tint &middot; Security Film &middot; 24/7 Graffiti Removal</span>
+      <a class="top-ribbon__link" href="tel:+12135550194" data-config-phone>(213)&nbsp;555&#8209;0194</a>
     </div>
-    <div class="section">
-      <h3>Our Services</h3>
-      <ul>
-        <li><b>Graffiti Removal:</b> Eradicate paint, marker, and etching from windows, mirrors, and glass walls.</li>
-        <li><b>Tint Film Removal:</b> Remove old, damaged, or unwanted window tint films – clean and residue-free.</li>
-        <li><b>Glass Cleaning:</b> Deep cleaning and polishing for streak-free windows.</li>
-        <li><b>Maintenance Plans:</b> Scheduled services to keep your property looking sharp year-round.</li>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header" id="top">
+    <div class="container nav-bar">
+      <a class="brand" href="#top" aria-label="Tag-Away home">
+        <span class="brand__badge">Tag-Away</span>
+        <span class="brand__byline">Albert Camacho</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#dtla-graffiti">DTLA Vandalism</a></li>
+          <li><a href="#film-specs">Film Specs</a></li>
+          <li><a href="#work">Before &amp; After</a></li>
+          <li><a href="#about">About Albert</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn--primary btn--sm" id="header-cta" href="#contact">Request Walkthrough</a>
+      </div>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+        aria-label="Open menu"
+      >
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <ul class="mobile-drawer__list">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#dtla-graffiti">DTLA Vandalism</a></li>
+        <li><a href="#film-specs">Film Specs</a></li>
+        <li><a href="#work">Before &amp; After</a></li>
+        <li><a href="#about">About Albert</a></li>
+        <li><a href="#faq">FAQ</a></li>
       </ul>
-    </div>
-    <div class="section">
-      <h3>Why Choose Us?</h3>
-      <ul>
-        <li>24/7 Emergency Response</li>
-        <li>Licensed & Insured Technicians</li>
-        <li>Eco-Friendly & Safe Solutions</li>
-        <li>Satisfaction Guaranteed</li>
-      </ul>
-    </div>
-    <div class="cta">
-      Get a Free Quote Today!<br>
-      <b>Phone:</b> [Your Phone Number]<br>
-      <b>Email:</b> [Your Email Address]<br>
-      <b>Online Booking:</b> <a href="#">[Book Now]</a>
-    </div>
-    <div class="section">
-      <h3>Before & After Gallery</h3>
-      <div class="gallery">
-        <!-- Replace src with your actual job images -->
-        <img src="before1.jpg" alt="Before Graffiti Removal">
-        <img src="after1.jpg" alt="After Graffiti Removal">
-        <img src="before2.jpg" alt="Before Tint Removal">
-        <img src="after2.jpg" alt="After Tint Removal">
+      <div class="mobile-drawer__cta">
+        <a class="btn btn--yellow" href="tel:+12135550194" data-config-phone>(213)&nbsp;555&#8209;0194</a>
+        <a class="btn btn--primary" href="#contact">Request a Free Walkthrough</a>
       </div>
     </div>
-    <div class="section">
-      <h3>Follow Us</h3>
-      <a href="#">Instagram</a> | 
-      <a href="#">Facebook</a> | 
-      <a href="#">LinkedIn</a>
-    </div>
-    <div class="section">
-      <h4>Proudly Serving [Your City/Region]</h4>
-    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="hero__intro-note">Downtown LA &middot; Owner-Operated Commercial Glass Specialist</p>
+          <h1 class="hero__title" id="hero-heading">
+            Commercial tint, security film &amp; graffiti protection &mdash; <em>installed personally</em>.
+          </h1>
+          <p class="lead hero__subtitle">
+            I help Downtown LA storefronts, showrooms, and commercial buildings cut harsh California glare and heat, reinforce glass against smash-and-grab entry, and remove tagging vandalism without costly glass replacements. When you call Tag-Away, you deal directly with me from walkthrough to final trim.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" id="hero-quote-btn" href="#contact">
+              Schedule a Free Glass Walkthrough
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="4" y1="10" x2="16" y2="10"></line>
+                <polyline points="11 5 16 10 11 15"></polyline>
+              </svg>
+            </a>
+            <a class="btn btn--yellow" id="hero-work-btn" href="#work">See Before &amp; After Work</a>
+          </div>
+          <div class="hero__facts">
+            <div>
+              <span class="fact__value">8&ndash;14 Mil</span>
+              <span class="fact__label">Commercial safety &amp; security film grades</span>
+            </div>
+            <div>
+              <span class="fact__value">24/7 DTLA</span>
+              <span class="fact__label">Emergency storefront graffiti dispatch</span>
+            </div>
+            <div>
+              <span class="fact__value">Zero Downtime</span>
+              <span class="fact__label">Off-hours &amp; weekend commercial installs</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero__media hero__frame">
+          <img
+            src="assets/images/dtla-hero-storefront.jpg"
+            alt="Empty Downtown Los Angeles Arts District commercial storefront with sleek neutral architectural window tint reflecting palm trees and the DTLA skyline"
+            width="1376"
+            height="768"
+            fetchpriority="high"
+          >
+          <figcaption class="hero__caption">
+            <span>Downtown LA Arts District commercial glazing &mdash; neutral solar &amp; safety protection</span>
+            <span class="hero__caption-tag">Licensed &amp; Insured</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Core Commercial Services -->
+    <section class="section section--surface" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Commercial Services</p>
+          <h2 id="services-heading">Three focused ways I protect commercial glass</h2>
+          <p class="lead">
+            Street-level Los Angeles storefronts and office bays deal with intense sun, break-in risk, and overnight tagging. Every film I install is architectural-grade, optically clear, and matched to your glazing type.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-card__num">01 / SOLAR &amp; ARCHITECTURAL</span>
+            <h3>Commercial Window Tinting</h3>
+            <p class="service-card__desc">
+              Lower AC costs, eliminate harsh afternoon glare, and stop 99% of UV rays from fading retail merchandise, wood floors, and displays &mdash; while keeping your storefront crisp and inviting from the sidewalk.
+            </p>
+            <ul class="service-card__list">
+              <li>Neutral charcoal, ceramic &amp; dual-reflective architectural films</li>
+              <li>Up to 78% solar heat rejection for west-facing LA bays</li>
+              <li>Daytime privacy options for clinics, lobbies &amp; ground offices</li>
+              <li>Clean stripping &amp; replacement of old, purpled or bubbled tint</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__num">02 / IMPACT &amp; FORCED ENTRY</span>
+            <h3>Security &amp; Safety Film Installation</h3>
+            <p class="service-card__desc">
+              Heavy-duty multi-ply safety laminate bonds directly to existing storefront glass, holding shattered panes together as a tough membrane that slows down smash-and-grab intruders and retains dangerous shards.
+            </p>
+            <ul class="service-card__list">
+              <li>8-mil, 12-mil &amp; 14-mil clear or solar-security combo films</li>
+              <li>Structural silicone wet-glaze frame attachment systems</li>
+              <li>Meets ANSI Z97.1 &amp; CPSC safety glazing impact standards</li>
+              <li>Ideal for retail displays, pharmacies, glass doors &amp; lobbies</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__num">03 / VANDALISM DEFENSE</span>
+            <h3>Graffiti Removal &amp; Anti-Graffiti Film</h3>
+            <p class="service-card__desc">
+              Fast removal of spray paint, permanent markers, and acid etching from commercial glass &mdash; paired with invisible sacrificial film so future vandalism peels cleanly off in minutes instead of requiring a $3,000 glass replacement.
+            </p>
+            <ul class="service-card__list">
+              <li>24/7 emergency graffiti cleanup for tagged storefronts</li>
+              <li>4-mil &amp; 6-mil optically clear sacrificial exterior shield</li>
+              <li>Protects storefronts, mirrors, elevator cabs &amp; display cases</li>
+              <li>Recurring commercial maintenance &amp; rapid film-swap plans</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Downtown LA Tagging & Vandalism Spotlight -->
+        <div class="dtla-spotlight reveal" id="dtla-graffiti">
+          <figure class="dtla-spotlight__media">
+            <img
+              src="assets/images/dtla-graffiti-vandalism.jpg"
+              alt="Commercial storefront near Downtown Los Angeles with heavy spray-paint tagging vandalism across three large storefront glass panes and the DTLA skyline down the street"
+              width="1200"
+              height="896"
+              loading="lazy"
+            >
+            <figcaption class="dtla-spotlight__caption">
+              Typical overnight storefront tagging near Downtown LA &mdash; removable &amp; preventable without replacing glass
+            </figcaption>
+          </figure>
+
+          <div class="dtla-spotlight__body">
+            <p class="eyebrow">Downtown LA Vandalism Response</p>
+            <h3>Tagged near Downtown LA? Don&rsquo;t replace the glass &mdash; strip it &amp; shield it.</h3>
+            <p>
+              Across DTLA corridors, layered spray paint, marker drips, and key-scratch tags can turn an inviting storefront into an eyesore overnight. Calling a glazier to replace large tempered bays costs thousands and leaves your frontage boarded up for days.
+            </p>
+            <p>
+              I remove paint and marker residue cleanly without scratching your glass, then install an optically clear <strong>6-mil sacrificial anti-graffiti film</strong> on the exterior face. The next time vandals hit your pane, I peel the sacrificial sheet off and lay fresh film the same morning.
+            </p>
+            <ul class="dtla-districts" aria-label="Downtown LA commercial neighborhoods served">
+              <li>Arts District</li>
+              <li>Historic Core</li>
+              <li>Fashion District</li>
+              <li>Little Tokyo</li>
+              <li>South Park</li>
+              <li>Koreatown</li>
+            </ul>
+            <a class="btn btn--primary btn--sm" href="#contact">Request Emergency DTLA Dispatch</a>
+          </div>
+        </div>
+
+        <div class="services-addon reveal">
+          <div class="services-addon__copy">
+            <strong>Need old commercial tint removed first?</strong>
+            <span>I handle full adhesive-free removal of failed, bubbling, or peeling legacy film along with deep razor-safe commercial glass cleaning before any new installation.</span>
+          </div>
+          <a class="btn btn--secondary btn--sm" href="#contact">Ask About Strip &amp; Re-Film</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Commercial Film Spec Guide (Rich Crimson & Yellow Section) -->
+    <section class="section section--crimson" id="film-specs" aria-labelledby="specs-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Technical Specifications</p>
+          <h2 id="specs-heading">Straightforward film specs, zero sales jargon</h2>
+          <p class="lead">
+            Compare the three commercial film systems I install most often across Los Angeles. During your on-site walkthrough, I bring physical swatch books so you can test clarity directly on your own windows.
+          </p>
+        </div>
+
+        <div class="specs-layout">
+          <div class="reveal">
+            <div class="spec-tabs" id="spec-tablist" role="tablist" aria-label="Commercial window film specifications">
+              <button
+                type="button"
+                class="spec-tab"
+                id="tab-security"
+                role="tab"
+                aria-selected="true"
+                aria-controls="panel-security"
+                tabindex="0"
+              >
+                Security &amp; Safety Film
+              </button>
+              <button
+                type="button"
+                class="spec-tab"
+                id="tab-solar"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-solar"
+                tabindex="-1"
+              >
+                Commercial Solar Tint
+              </button>
+              <button
+                type="button"
+                class="spec-tab"
+                id="tab-graffiti"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-graffiti"
+                tabindex="-1"
+              >
+                Anti-Graffiti Shield
+              </button>
+            </div>
+
+            <div class="spec-panel" id="panel-security" role="tabpanel" aria-labelledby="tab-security">
+              <h3 class="spec-panel__title">8-Mil to 14-Mil Structural Security Film</h3>
+              <p class="spec-panel__summary">
+                Engineered with micro-layered polyester and aggressive pressure-sensitive adhesives. Available completely crystal-clear for street-facing retail visibility or paired with solar tint for one-pass heat and forced-entry protection.
+              </p>
+              <div class="spec-metrics">
+                <div class="spec-metric">
+                  <span class="spec-metric__label">Film Thickness</span>
+                  <span class="spec-metric__value">8-Mil / 12-Mil / 14-Mil</span>
+                </div>
+                <div class="spec-metric">
+                  <span class="spec-metric__label">Visible Light (VLT)</span>
+                  <span class="spec-metric__value">88% Clear or 20%&ndash;50% Tinted</span>
+                </div>
+                <div class="spec-metric">
+                  <span class="spec-metric__label">Frame Anchoring</span>
+                  <span class="spec-metric__value">Dow-Grade Wet-Glaze Silicone</span>
+                </div>
+                <div class="spec-metric">
+                  <span class="spec-metric__label">UV Rejection</span>
+                  <span class="spec-metric__value">99%+ UV-A &amp; UV-B Blocked</span>
+                </div>
+              </div>
+              <p class="spec-panel__note">
+                Best for: Retail storefronts, glass entry doors, ground-floor offices, jewelry &amp; electronics shops, and studios needing smash-and-grab deterrence.
+              </p>
+            </div>
+
+            <div class="spec-panel" id="panel-solar" role="tabpanel" aria-labelledby="tab-solar" hidden>
+              <h3 class="spec-panel__title">Architectural Commercial Solar Control</h3>
+              <p class="spec-panel__summary">
+                Spectrally selective ceramic and neutral dual-reflective commercial films designed to cut intense Los Angeles sun and AC strain while maintaining crisp, undistorted sightlines day and night.
+              </p>
+              <div class="spec-metrics">
+                <div class="spec-metric">
+                  <span class="spec-metric__label">Solar Energy Rejected</span>
+                  <span class="spec-metric__value">Up to 78% TSER</span>
+                </div>
+                <div class="spec-metric">
+                  <span class="spec-metric__label">Glare Reduction</span>
+                  <span class="spec-metric__value">45% &ndash; 82% Depending on Shade</span>
+                </div>
+                <div class="spec-metric">
+                  <span class="spec-metric__label">Visible Light (VLT)</span>
+                  <span class="spec-metric__value">15%, 30%, 40% &amp; 70% Ceramic</span>
+                </div>
+                <div class="spec-metric">
+                  <span class="spec-metric__label">Commercial Warranty</span>
+                  <span class="spec-metric__value">10&ndash;15 Yr Manufacturer Backed</span>
+                </div>
+              </div>
+              <p class="spec-panel__note">
+                Best for: Sun-baked office suites, restaurants, medical clinics, fitness studios, and retail spaces protecting interior displays from sun fade.
+              </p>
+            </div>
+
+            <div class="spec-panel" id="panel-graffiti" role="tabpanel" aria-labelledby="tab-graffiti" hidden>
+              <h3 class="spec-panel__title">4-Mil &amp; 6-Mil Sacrificial Anti-Graffiti Film</h3>
+              <p class="spec-panel__summary">
+                Installed on the exterior side of commercial glass as a virtually invisible sacrificial barrier. When vandals spray-paint, key-scratch, or acid-etch the window, the film absorbs the damage and peels away cleanly without touching your glass.
+              </p>
+              <div class="spec-metrics">
+                <div class="spec-metric">
+                  <span class="spec-metric__label">Barrier Thickness</span>
+                  <span class="spec-metric__value">4-Mil &amp; Heavy 6-Mil Exterior</span>
+                </div>
+                <div class="spec-metric">
+                  <span class="spec-metric__label">Optical Clarity</span>
+                  <span class="spec-metric__value">90%+ Visually Undetectable</span>
+                </div>
+                <div class="spec-metric">
+                  <span class="spec-metric__label">Cost vs. New Glass</span>
+                  <span class="spec-metric__value">~80% Less Than Replacement</span>
+                </div>
+                <div class="spec-metric">
+                  <span class="spec-metric__label">Swap Turnaround</span>
+                  <span class="spec-metric__value">Under 1 Hour Per Bay</span>
+                </div>
+              </div>
+              <p class="spec-panel__note">
+                Best for: Street-level DTLA storefronts, transit corridors, downtown corners, restroom mirrors, and property managers tired of repeat glass replacement invoices.
+              </p>
+            </div>
+          </div>
+
+          <figure class="spec-photo reveal">
+            <img
+              src="assets/images/dtla-security-glass.jpg"
+              alt="Clean Downtown Los Angeles commercial corner storefront with reinforced tinted architectural glass reflecting palm trees and brick buildings"
+              width="1100"
+              height="821"
+              loading="lazy"
+            >
+            <figcaption class="spec-photo__caption">
+              <strong>Precision edge-to-edge glazing finish.</strong> Every commercial pane is deep-cleaned, micro-trimmed cleanly to the gasket line, and perimeter-anchored so film edges stay locked down under heavy sun and impact.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Before & After Showcase -->
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Before &amp; After</p>
+          <h2 id="work-heading">See the difference on real commercial glass</h2>
+          <p class="lead">
+            Drag the divider across each project to compare conditions before and after restoration. Switch between storefront graffiti remediation and failed office tint replacement.
+          </p>
+        </div>
+
+        <div class="work-controls reveal">
+          <div class="case-switcher" role="group" aria-label="Choose a before and after project">
+            <button type="button" class="case-btn" id="case-btn-graffiti" data-case="graffiti" aria-pressed="true">
+              01. Storefront Graffiti &amp; Shield
+            </button>
+            <button type="button" class="case-btn" id="case-btn-tint" data-case="tint" aria-pressed="false">
+              02. Failed Tint Strip &amp; Solar Film
+            </button>
+          </div>
+          <span class="work-hint">Drag handle or use &larr; / &rarr; arrow keys</span>
+        </div>
+
+        <div class="comparison-grid reveal">
+          <div class="ba-slider" id="ba-slider">
+            <img
+              class="ba-slider__img"
+              id="ba-after-img"
+              src="assets/images/graffiti-after.jpg"
+              alt="Commercial retail storefront glass completely spotless after graffiti removal and anti-graffiti film installation"
+              width="1200"
+              height="896"
+              loading="lazy"
+            >
+            <div class="ba-slider__before-wrap">
+              <img
+                class="ba-slider__img"
+                id="ba-before-img"
+                src="assets/images/graffiti-before.jpg"
+                alt="Commercial retail storefront glass vandalized with black and white spray paint graffiti"
+                width="1200"
+                height="896"
+                loading="lazy"
+              >
+            </div>
+            <span class="ba-slider__label ba-slider__label--before">Before</span>
+            <span class="ba-slider__label ba-slider__label--after">After</span>
+            <div class="ba-slider__divider" aria-hidden="true"></div>
+            <button
+              type="button"
+              class="ba-slider__handle"
+              id="ba-handle"
+              role="slider"
+              aria-label="Comparison slider between before and after photos"
+              aria-valuemin="4"
+              aria-valuemax="96"
+              aria-valuenow="50"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 3 12 9 6"></polyline>
+                <polyline points="15 6 21 12 15 18"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <aside class="case-details" aria-live="polite">
+            <span class="case-details__tag" id="case-tag">Storefront Restoration &amp; Protection</span>
+            <h3 id="case-title">Retail Storefront Graffiti Removal &amp; 6-Mil Sacrificial Film</h3>
+            <p class="case-details__summary" id="case-summary">
+              Removed layered spray paint and marker vandalism without scratching the tempered storefront glass, then sealed the exterior pane with optically clear sacrificial anti-graffiti film so future tagging peels off in minutes.
+            </p>
+            <dl class="case-specs" id="case-specs">
+              <div class="case-specs__row">
+                <dt>Property Type</dt>
+                <dd>Street-Level Retail Storefront</dd>
+              </div>
+              <div class="case-specs__row">
+                <dt>Film Installed</dt>
+                <dd>6-Mil Clear Anti-Graffiti Film</dd>
+              </div>
+              <div class="case-specs__row">
+                <dt>Turnaround</dt>
+                <dd>Same-Morning Dispatch (2.5 hrs)</dd>
+              </div>
+              <div class="case-specs__row">
+                <dt>Glass Replaced</dt>
+                <dd>0 Panes (Saved ~$3,400)</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal Owner-Operator Section: About Albert Camacho -->
+    <section class="section section--surface" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="founder-card reveal">
+          <div class="founder-card__photo">
+            <img
+              src="assets/images/dtla-tools-craft.jpg"
+              alt="Commercial window film installation tools, security film and charcoal tint rolls, squeegees, and glass swatch deck on a sunlit Downtown LA loft workbench overlooking the DTLA skyline"
+              width="896"
+              height="1200"
+              loading="lazy"
+            >
+          </div>
+          <div class="founder-card__meta">
+            <span class="founder-card__name">Albert Camacho</span>
+            <span class="founder-card__role">Owner &middot; DTLA Commercial Film</span>
+          </div>
+        </div>
+
+        <div class="about-story reveal">
+          <p class="eyebrow">Personal Craft, Commercial Grade</p>
+          <h2 id="about-heading">Hi, I&rsquo;m Albert Camacho &mdash; I run Tag-Away personally.</h2>
+          <p>
+            When a Downtown LA storefront gets tagged at 2 a.m., or a commercial suite is baking in afternoon glare, business owners don&rsquo;t want a national call center or a rotating cast of subcontractors. They want one dependable local specialist who picks up the phone, shows up on time, and takes pride in leaving every pane spotless.
+          </p>
+          <p>
+            I built <strong>Tag-Away</strong> around a simple promise: <strong>commercial-grade materials, clean job sites, and honest recommendations</strong>. If a pane only needs graffiti removal and a sacrificial shield instead of a full tint package, I&rsquo;ll tell you straight. And because I know how disruptive daytime work can be for customers and staff, I gladly schedule installations early mornings, evenings, or weekends.
+          </p>
+
+          <div class="signature-block">
+            <blockquote>
+              &ldquo;Your front glass is the first handshake your business gives the street. My job is keeping it clear, secure, and tag-free &mdash; without getting in the way of your workday.&rdquo;
+            </blockquote>
+            <cite>&mdash; Albert Camacho, Tag-Away Commercial Window Film &middot; Los Angeles</cite>
+          </div>
+
+          <div class="process-steps">
+            <div class="process-step">
+              <span class="process-step__num">01</span>
+              <div>
+                <h3>Free On-Site Glass Walkthrough</h3>
+                <p>I inspect your glass type (tempered, laminated, dual-pane), measure panes accurately, and hold real film swatches up against your windows so there are zero surprises.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <span class="process-step__num">02</span>
+              <div>
+                <h3>Clean, Low-Disruption Installation</h3>
+                <p>Floors and fixtures are protected with drop cloths, existing glass is deep-cleaned or stripped residue-free, and new film is precision-trimmed and anchored.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <span class="process-step__num">03</span>
+              <div>
+                <h3>Direct Support After the Job</h3>
+                <p>You keep my direct number. Whether you need a single sacrificial graffiti sheet swapped out months later or want to secure another bay, you know exactly who&rsquo;s coming.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="industries-bar">
+            <p class="industries-bar__label">Commercial Spaces I Serve Across LA</p>
+            <ul class="industries-list">
+              <li>Retail Storefronts</li>
+              <li>Restaurants &amp; Caf&eacute;s</li>
+              <li>Office Suites &amp; Lofts</li>
+              <li>Medical &amp; Dental Clinics</li>
+              <li>Property Management Groups</li>
+              <li>Showrooms &amp; Galleries</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Commercial FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-layout">
+        <div class="reveal">
+          <p class="eyebrow">Common Questions</p>
+          <h2 id="faq-heading">Practical answers for business owners</h2>
+          <p class="lead lead--spaced">
+            Quick details on scheduling, glass compatibility, security ratings, and DTLA graffiti response. Have a specific glazing setup? Send a note below and I&rsquo;ll answer directly.
+          </p>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" id="faq-btn-1" aria-expanded="true" aria-controls="faq-panel-1">
+              <span>Can you install commercial window tint or security film after business hours?</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <section class="faq-panel" id="faq-panel-1" aria-labelledby="faq-btn-1">
+              <p>Yes. Most retail storefronts, restaurants, and medical offices prefer early-morning, evening, or weekend installs so foot traffic and staff are never interrupted. I schedule around your operating hours at no hidden surcharge.</p>
+            </section>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" id="faq-btn-2" aria-expanded="false" aria-controls="faq-panel-2">
+              <span>Will security film make my storefront look dark or hide our window displays?</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <section class="faq-panel" id="faq-panel-2" aria-labelledby="faq-btn-2" hidden>
+              <p>Not at all. Pure safety and security films (8-mil to 14-mil) are optically clear, so passersby see your merchandise clearly while the glass gains heavy shatter-retention and forced-entry resistance. If you also want heat and glare control, we can use a light neutral 50%&ndash;70% solar-security combo.</p>
+            </section>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" id="faq-btn-3" aria-expanded="false" aria-controls="faq-panel-3">
+              <span>How does sacrificial anti-graffiti film save money compared to glass replacement?</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <section class="faq-panel" id="faq-panel-3" aria-labelledby="faq-btn-3" hidden>
+              <p>Replacing a single large tempered commercial storefront pane often runs $2,000&ndash;$5,000+ with weeks of lead time and board-up costs. Sacrificial anti-graffiti film takes the hit from spray paint, scratch-tagging, or acid etching &mdash; I simply peel off the damaged sheet and apply a fresh layer the same day for a fraction of the cost.</p>
+            </section>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" id="faq-btn-4" aria-expanded="false" aria-controls="faq-panel-4">
+              <span>Can you remove old bubbling or purple tint before installing new film?</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <section class="faq-panel" id="faq-panel-4" aria-labelledby="faq-btn-4" hidden>
+              <p>Yes. Removing aged, bubbling adhesive tint cleanly is one of my specialties. I strip the degraded film and residual glue using glass-safe solutions and fresh stainless blades so your panes are crystal-clear and ready for modern ceramic or security film.</p>
+            </section>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" id="faq-btn-5" aria-expanded="false" aria-controls="faq-panel-5">
+              <span>How quickly can you respond to overnight graffiti near Downtown LA?</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <section class="faq-panel" id="faq-panel-5" aria-labelledby="faq-btn-5" hidden>
+              <p>I offer 24/7 emergency dispatch for commercial graffiti removal across DTLA and surrounding neighborhoods. Fast cleanup protects your brand image and discourages repeat tagging &mdash; call or text directly and I&rsquo;ll prioritize getting your glass clean before doors open.</p>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Walkthrough Request -->
+    <section class="section section--surface" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-direct reveal">
+          <div>
+            <p class="eyebrow">Direct Contact</p>
+            <h2 id="contact-heading">Let&rsquo;s walk your glass and get you a clear quote.</h2>
+            <p class="lead lead--spaced">
+              Tell me a bit about your storefront or commercial space, or call me directly. I respond personally the same day with straightforward pricing and zero pressure.
+            </p>
+          </div>
+
+          <div class="contact-card">
+            <p class="contact-card__title">Reach Albert Camacho Directly</p>
+            <ul class="contact-details">
+              <li>
+                <span class="contact-details__label">Call or Text</span>
+                <a class="contact-details__val" id="contact-phone-link" href="tel:+12135550194" data-config-phone>(213)&nbsp;555&#8209;0194</a>
+              </li>
+              <li>
+                <span class="contact-details__label">Email</span>
+                <a class="contact-details__val" id="contact-email-link" href="mailto:albert@tag-away.com" data-config-email>albert@tag-away.com</a>
+              </li>
+              <li>
+                <span class="contact-details__label">Service Area</span>
+                <span class="contact-details__val" data-config-text="serviceRegion">Downtown LA (DTLA), Arts District &amp; Greater Los Angeles</span>
+              </li>
+              <li>
+                <span class="contact-details__label">Hours</span>
+                <span class="contact-details__val" data-config-text="hours">Mon&ndash;Sat, 6:00 AM &ndash; 8:00 PM (After-Hours Installs Available)</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="emergency-callout">
+            <p class="emergency-callout__label" data-config-text="emergencyLineNote">24/7 Emergency DTLA Graffiti &amp; Shattered-Glass Dispatch</p>
+            <p>Storefront tagged overnight? Call directly for priority same-morning graffiti removal and protective film re-application.</p>
+          </div>
+        </div>
+
+        <div class="quote-form-wrap reveal">
+          <form class="quote-form" id="quote-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="client-name">Your Name</label>
+                <input type="text" id="client-name" name="name" autocomplete="name" placeholder="Jordan Rivera" required>
+              </div>
+              <div class="field">
+                <label for="business-name">Business or Property Name</label>
+                <input type="text" id="business-name" name="business" autocomplete="organization" placeholder="Arts District Showroom">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="client-contact">Best Phone Number or Email</label>
+              <input type="text" id="client-contact" name="contact" placeholder="(213) 555-0148 or jordan@business.com" required>
+            </div>
+
+            <div class="field">
+              <fieldset>
+                <legend>Services Needed</legend>
+                <div class="checkbox-grid">
+                  <label class="check-option">
+                    <input type="checkbox" name="services[]" value="Commercial Window Tint" checked>
+                    <span>Commercial Window Tint</span>
+                  </label>
+                  <label class="check-option">
+                    <input type="checkbox" name="services[]" value="Security &amp; Safety Film">
+                    <span>Security &amp; Safety Film</span>
+                  </label>
+                  <label class="check-option">
+                    <input type="checkbox" name="services[]" value="Graffiti Removal / Anti-Graffiti Film">
+                    <span>Graffiti Removal / Shield</span>
+                  </label>
+                  <label class="check-option">
+                    <input type="checkbox" name="services[]" value="Old Tint Removal &amp; Glass Cleaning">
+                    <span>Old Tint Strip &amp; Clean</span>
+                  </label>
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="glass-scope">Approximate Scope</label>
+                <select id="glass-scope" name="scope">
+                  <option value="Small storefront (1–5 panes)">Small storefront (1&ndash;5 panes)</option>
+                  <option value="Medium retail / office (6–15 panes)">Medium retail / office (6&ndash;15 panes)</option>
+                  <option value="Large commercial facade (16+ panes)">Large commercial facade (16+ panes)</option>
+                  <option value="Multi-location / property portfolio">Multi-location / property portfolio</option>
+                  <option value="Not sure yet — please measure on site">Not sure yet &mdash; measure on site</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="project-urgency">Timeline</label>
+                <select id="project-urgency" name="urgency">
+                  <option value="Standard quote (this week)">Standard quote (this week)</option>
+                  <option value="24/7 Emergency graffiti removal">24/7 Emergency graffiti removal</option>
+                  <option value="Planning for next month">Planning for next month</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="project-notes">Project Notes (optional)</label>
+              <textarea id="project-notes" name="notes" placeholder="Share neighborhood/cross-streets, glass issues (sun glare, break-in risk, tagging), or preferred after-hours access..."></textarea>
+            </div>
+
+            <p class="form-error" id="quote-form-error" role="alert" hidden></p>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn--primary" id="quote-submit-btn">Prepare Walkthrough Request</button>
+              <p class="form-note">Free on-site estimates &middot; Licensed &amp; insured</p>
+            </div>
+          </form>
+
+          <div class="form-confirmation" id="quote-confirmation" role="status" aria-live="polite" hidden>
+            <h3>Your walkthrough summary is ready</h3>
+            <p>Send it straight to Albert Camacho via email with one click, or copy the details below to text or email directly.</p>
+            <pre class="confirmation-summary" id="quote-summary-text"></pre>
+            <div class="confirmation-actions">
+              <a class="btn btn--primary btn--sm" id="quote-mailto-btn" href="mailto:albert@tag-away.com">Open in Email App</a>
+              <button type="button" class="btn btn--yellow btn--sm" id="quote-copy-btn">Copy Request Details</button>
+              <button type="button" class="btn btn--secondary btn--sm" id="quote-reset-btn">Start Another</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Tag-Away back to top">
+            <span class="brand__badge">Tag-Away</span>
+            <span class="brand__byline">Albert Camacho</span>
+          </a>
+          <p>
+            Owner-operated commercial window tinting, heavy-duty security film installation, and rapid graffiti removal for Downtown LA storefronts and commercial properties.
+          </p>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h3>Services</h3>
+            <ul>
+              <li><a href="#services">Commercial Window Tint</a></li>
+              <li><a href="#services">Security &amp; Safety Film</a></li>
+              <li><a href="#dtla-graffiti">DTLA Graffiti Removal</a></li>
+              <li><a href="#film-specs">Film Specifications</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="#work">Before &amp; After Work</a></li>
+              <li><a href="#about">About Albert</a></li>
+              <li><a href="#faq">Commercial FAQ</a></li>
+              <li><a href="#contact">Request Walkthrough</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Connect</h3>
+            <ul>
+              <li><a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" data-config-social="instagram">Instagram</a></li>
+              <li><a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" data-config-social="linkedin">LinkedIn</a></li>
+              <li><a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" data-config-social="facebook">Facebook</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> Tag-Away Commercial Window Film &amp; Graffiti Removal. All rights reserved.</span>
+        <span>Proudly serving <span data-config-text="serviceRegion">Downtown LA (DTLA), Arts District &amp; Greater Los Angeles</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
